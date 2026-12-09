@@ -1,0 +1,8 @@
+{
+  "name": "Modo Jorge (FPS máximo)",
+  "loader": "fabric",
+  "jvmArgs": "-XX:+UseG1GC -XX:MaxGCPauseMillis=50 -XX:+DisableExplicitGC -XX:+ParallelRefProcEnabled -Xss1M",
+  "ramHint": "metade da RAM do aparelho, máx 3072 MB",
+  "renderer": "MobileGlues (ou Holy GL4ES se der problema)",
+  "mods": ["Sodium", "Lithium", "FerriteCore", "ImmediatelyFast", "EntityCulling", "ModernFix"]
+}
